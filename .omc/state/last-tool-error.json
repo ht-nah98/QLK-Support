@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"pkill -9 -f \\\"next\\\" 2>/dev/null; sleep 2; rm -rf /home/user/Desktop/feature-request/.next && echo \\\"cleaned\\\"\",\"description\":\"Kill next and clear cache\"}",
+  "error": "Exit code 1\n[rerun: b61]",
+  "timestamp": "2026-04-15T01:57:23.484Z",
+  "retry_count": 2
+}
